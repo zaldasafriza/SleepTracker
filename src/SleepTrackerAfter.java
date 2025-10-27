@@ -87,13 +87,13 @@ class SleepCalculator {
      */
     public double calculateDuration(double sleepTime, double wakeTime) {
         if (wakeTime < sleepTime) {
-            return calc(sleepTime, wakeTime);
+            return getADouble(sleepTime, wakeTime);
         } else {
             return wakeTime - sleepTime;
         }
     }
 
-    private static double calc(double sleepTime, double wakeTime) {
+    private static double getADouble(double sleepTime, double wakeTime) {
         return (24 - sleepTime) + wakeTime;
     }
 
